@@ -1,0 +1,7 @@
+Order_ID,Customer_Name,Product,Quantity,Price,Order_Date,City
+101,Arun,Laptop,2,50000.0,2026-01-01,Chennai
+102,Bala,Mobile,1,15000.0,2026-01-02,Chennai
+103,Charan,Tablet,2,20000.0,2026-01-03,Bangalore
+104,Divya,Laptop,3,50000.0,2026-01-04,Delhi
+105,Esha,Mobile,2,15000.0,2026-01-05,Mumbai
+107,Unknown,Laptop,4,50000.0,2026-01-07,Chennai
