@@ -1,0 +1,21 @@
+Customer_ID,Age,Gender,City,Total_Purchases,Total_Spend,Preferred_Category,Last_Purchase_Days_Ago,Age_Group,Customer_Segment
+C001,22,Male,Chennai,12,65000,Electronics,5,18-25,High Value
+C002,25,Female,Bangalore,8,32000,Fashion,12,18-25,Regular
+C003,35,Male,Hyderabad,15,85000,Electronics,3,26-35,High Value
+C004,42,Female,Mumbai,5,22000,Fashion,25,36-45,Regular
+C005,29,Male,Chennai,10,48000,Furniture,8,26-35,High Value
+C006,55,Female,Delhi,3,15000,Grocery,45,46-60,Occasional
+C007,31,Male,Bangalore,18,95000,Electronics,2,26-35,High Value
+C008,24,Female,Chennai,7,28000,Fashion,18,18-25,Regular
+C009,45,Male,Hyderabad,9,55000,Furniture,10,36-45,High Value
+C010,38,Female,Mumbai,14,72000,Electronics,4,36-45,High Value
+C011,21,Male,Delhi,2,8000,Fashion,60,18-25,Occasional
+C012,33,Female,Bangalore,11,52000,Grocery,7,26-35,High Value
+C013,48,Male,Chennai,16,90000,Electronics,3,46-60,High Value
+C014,27,Female,Hyderabad,6,24000,Fashion,30,26-35,Regular
+C015,52,Male,Mumbai,4,18000,Furniture,50,46-60,Occasional
+C016,30,Female,Delhi,13,68000,Electronics,6,26-35,High Value
+C017,40,Male,Bangalore,9,42000,Grocery,15,36-45,Regular
+C018,23,Female,Chennai,17,88000,Fashion,2,18-25,High Value
+C019,36,Male,Hyderabad,5,26000,Furniture,22,36-45,Regular
+C020,28,Female,Mumbai,12,61000,Electronics,5,26-35,High Value
